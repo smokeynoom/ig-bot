@@ -357,8 +357,17 @@ def main():
     else:
         caption = str(out.get("caption", "")).strip()[:2100] or CAPTION_TEMPLATE
         path = os.path.join(tempfile.gettempdir(), "quote.mp4")
-        render_quote(overlay, path)
-        source = "gemini"
+        try:
+            render_quote(overlay, path)
+            source = "gemini"
+        except Exception as e:
+            # A broken render must not cost the hour: post a ready-made video instead.
+            log("Render failed:", e)
+            if not queue:
+                raise
+            item_id, path, caption = pick_pool()
+            overlay = item_id
+            source = "pool"
 
     log("posting", source, overlay)
     if DRY_RUN:
