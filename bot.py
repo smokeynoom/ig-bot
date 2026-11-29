@@ -70,11 +70,10 @@ def build_posted(state):
 
 
 def all_ids():
-    # GitHub bot owns the newer lanes only. The n8n workflow owns f/m/r/v, so the two never overlap.
-    return ([f"t{i:02d}" for i in range(1, 31)] + [f"u{i:02d}" for i in range(1, 31)]
-            + [f"w{i:02d}" for i in range(1, 31)] + [f"y{i:02d}" for i in range(1, 31)]
-            + [f"z{i:02d}" for i in range(1, 31)] + [f"k{i:02d}" for i in range(1, 31)]
-            + [f"p{i:02d}" for i in range(1, 31)])
+    # Solid-background lanes (f,m,r + the re-rendered ones) interleaved so styles alternate.
+    # n8n is not running, so the GitHub bot owns every lane except the old rain-clip v videos.
+    lanes = "fmrtuwyzkp"
+    return [f"{l}{i:02d}" for i in range(1, 31) for l in lanes]
 
 
 def pool_post(item):
@@ -199,21 +198,21 @@ def render_quote(overlay, out_path):
     text = m.group(1) + "\n" + wrap(m.group(2)) if m else wrap(overlay)
     tf = os.path.join(tempfile.gettempdir(), "quote.txt")
     open(tf, "w", encoding="utf-8").write(text)
-    palettes = [("0x0b0b1a", "0x2a1f3d", "0x101828"), ("0x0d1117", "0x1f2a44", "0x0a0f1f"),
-                ("0x140c1c", "0x3a1c32", "0x0c0a14"), ("0x0a1414", "0x16302e", "0x0b0f12"),
-                ("0x151012", "0x33202a", "0x0e0b10")]
-    c = random.choice(palettes)
+    palettes = [("0xAC4C1C", "0xFFFFFF", "0xFFE1CD"), ("0xFAFAF8", "0x141414", "0x787878"),
+                ("0x16224A", "0xFFFFFF", "0xBEC8E1"), ("0x1E4A3A", "0xFFFFFF", "0xC8E1D4"),
+                ("0x5C1C4C", "0xFFFFFF", "0xE1C8DA"), ("0xF4E8D8", "0x3C2418", "0x8C6E5A"),
+                ("0x0E0E10", "0xFFFFFF", "0xA0A0A5"), ("0xE25C7A", "0xFFFFFF", "0xFFE1E8")]
+    bg, fg, hc = random.choice(palettes)
     main_font = os.path.join(ROOT, "fonts", "Poppins-Bold.ttf")
     handle_font = os.path.join(ROOT, "fonts", "Poppins-Medium.ttf")
     vf = ",".join([
-        f"drawtext=fontfile='{main_font}':textfile='{tf}':expansion=none:text_align=center:fontsize=62"
-        f":fontcolor=0xF6E7A1:line_spacing=18:borderw=3:bordercolor=black@0.6:x=(w-text_w)/2:y=(h-text_h)/2"
-        f":alpha='min(1,t/0.8)'",
-        f"drawtext=fontfile='{handle_font}':text='@sm':fontsize=42:fontcolor=white@0.6:borderw=2"
-        f":bordercolor=black@0.4:x=(w-text_w)/2:y=210",
+        f"drawtext=fontfile='{main_font}':textfile='{tf}':expansion=none:text_align=center:fontsize=66"
+        f":fontcolor={fg}:line_spacing=20:x=(w-text_w)/2:y=(h-text_h)/2+40",
+        f"drawtext=fontfile='{handle_font}':text='@sm':fontsize=42:fontcolor={hc}"
+        f":x=(w-text_w)/2:y=205",
     ])
     cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-           "-f", "lavfi", "-i", f"gradients=s=1080x1920:r=30:d={duration}:c0={c[0]}:c1={c[1]}:c2={c[2]}:n=3:speed=0.008",
+           "-f", "lavfi", "-i", f"color=c={bg}:s=1080x1920:r=30:d={duration}",
            "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
            "-t", str(duration), "-vf", vf,
            "-c:v", "libx264", "-pix_fmt", "yuv420p", "-profile:v", "high", "-preset", "medium", "-crf", "20",
