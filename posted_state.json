@@ -1,5 +1,5 @@
 {
- "lastPosted": 168,
+ "lastPosted": 169,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -162,7 +162,8 @@
   "r07",
   "z07",
   "k07",
-  "p07"
+  "p07",
+  "f08"
  ],
  "history": [
   1794975660780,
@@ -326,7 +327,8 @@
   1796045569037,
   1796049045447,
   1796052534386,
-  1796056026126
+  1796056026126,
+  1796059592291
  ],
  "recentQuotes": [
   "when they take twenty minutes to reply to a simple text and you still save every single notification just because it has their name on it",
@@ -346,9 +348,10 @@
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
  "lastSource": "pool",
- "lastMediaId": "17977557825178894",
- "lastCaption": "#lovequotes #relationshipgoals #couplegoals #lovelanguage",
+ "lastMediaId": "17954934354305879",
+ "lastCaption": "#flirty #relationshipgoals #lovequotes #couplegoals",
  "usedAudio": [
+  "1951298175845971",
   "183403658964987",
   "2241434826806507",
   "2101357253846242",
@@ -407,7 +410,6 @@
   "2128593841359055",
   "1951298175845971",
   "1924822242216699",
-  "1382788023218400",
-  "504188143420395"
+  "1382788023218400"
  ]
 }
