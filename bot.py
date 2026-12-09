@@ -12,6 +12,11 @@ POOL_SHARE = float(os.environ.get("POOL_SHARE") or 0.5)
 POOL_COUNT = 100
 QUOTA_RESERVE = 5
 DRY_RUN = os.environ.get("DRY_RUN") == "1"
+FORCE = os.environ.get("FORCE") == "1"
+# One post per time slot: 8 hour slots = 3 posts a day. Slots are aligned to UTC midnight, so with
+# SLOT_OFFSET_HOURS=0 they start at 00:00, 08:00 and 16:00 UTC (08:00, 16:00 and 00:00 in Malaysia).
+SLOT_HOURS = float(os.environ.get("SLOT_HOURS") or 8)
+SLOT_OFFSET_HOURS = float(os.environ.get("SLOT_OFFSET_HOURS") or 0)
 CAPTION_TEMPLATE = "#relatable #overthinking #realtalk"
 CAPTION_STYLE = ("Romantic, loyal, soft-spoken. Mix of: funny casual 'when...' relatable moments about missing "
                  "someone or waiting on a text; earnest advice about love and loyalty; soft aesthetic longing; "
@@ -305,8 +310,23 @@ def post_reel(path, caption, audio_id=None):
     return pub["id"]
 
 
+def slot_already_posted(state):
+    """True if a post already went out in the current slot (the workflow wakes up hourly, this keeps it to one per slot)."""
+    hist = state.get("history") or []
+    if not hist:
+        return False
+    slot_ms = SLOT_HOURS * 3600000
+    off_ms = SLOT_OFFSET_HOURS * 3600000
+    now_ms = time.time() * 1000
+    slot_start = ((now_ms - off_ms) // slot_ms) * slot_ms + off_ms
+    return hist[-1] >= slot_start
+
+
 def main():
     state = load_state()
+    if not FORCE and not DRY_RUN and slot_already_posted(state):
+        log("already posted in this slot, nothing to do")
+        return
     q = graph(f"{IG_USER}/content_publishing_limit", {"fields": "quota_usage,config"})
     d = (q.get("data") or [{}])[0]
     used = d.get("quota_usage", 0)

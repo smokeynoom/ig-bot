@@ -11,6 +11,9 @@ on:
       pool_share:
         description: "Chance of a queue video, 0 to 1 (0 forces a Gemini quote)"
         default: "0.5"
+      force:
+        description: "Post now even if this 8 hour slot already has a post (1 = yes)"
+        default: "0"
 
 permissions:
   contents: write
@@ -22,8 +25,9 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # Minutes from the start of one run to the start of the next one.
-  POST_EVERY_MIN: "58"
+  # The chain wakes up every CHECK_EVERY_MIN minutes. bot.py only posts once per 8 hour slot
+  # (3 posts a day, slots start at 00:00, 08:00 and 16:00 UTC), so most wake-ups do nothing.
+  CHECK_EVERY_MIN: "58"
   GH_REPO: ${{ github.repository }}
 
 jobs:
@@ -51,6 +55,7 @@ jobs:
           GRAPH_VERSION: ${{ secrets.GRAPH_VERSION }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
           POOL_SHARE: ${{ github.event.inputs.pool_share }}
+          FORCE: ${{ github.event.inputs.force }}
         run: python bot.py
       - name: Save state
         if: always()
@@ -66,7 +71,7 @@ jobs:
         run: |
           set -euo pipefail
           now=$(date +%s)
-          target=$((RUN_START + POST_EVERY_MIN * 60))
+          target=$((RUN_START + CHECK_EVERY_MIN * 60))
           if [ "$target" -gt "$now" ]; then
             echo "Waiting $(( (target - now) / 60 )) min before the next run"
             sleep $((target - now))
