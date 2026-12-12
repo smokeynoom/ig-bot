@@ -1,5 +1,5 @@
 {
- "lastPosted": 195,
+ "lastPosted": 196,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -186,7 +186,8 @@
   "r11",
   "z11",
   "k11",
-  "p11"
+  "p11",
+  "f12"
  ],
  "history": [
   1794975660780,
@@ -377,7 +378,8 @@
   1796977565358,
   1797005608159,
   1797036980583,
-  1797064872806
+  1797064872806,
+  1797092753251
  ],
  "recentQuotes": [
   "you make my whole nervous system slow down just by existing in the passenger seat and reaching for my hand without looking",
@@ -399,10 +401,11 @@
   "when you stare at your lock screen for ten full minutes after they text good morning because your day literally doesnt start until they reply",
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
- "lastSource": "gemini",
- "lastMediaId": "18580804843075731",
- "lastCaption": "my favorite passenger. #romancereels #lovequotes #softlove #relationshipgoals",
+ "lastSource": "pool",
+ "lastMediaId": "17992507202878363",
+ "lastCaption": "#flirty #relationshipgoals #lovequotes #couplegoals",
  "usedAudio": [
+  "1115641284390454",
   "2171202703776443",
   "1488892126453832",
   "2385329925545043",
@@ -461,7 +464,6 @@
   "2150999229139277",
   "1669192674919295",
   "1050193027505224",
-  "2376871309254408",
-  "1084014467176870"
+  "2376871309254408"
  ]
 }
