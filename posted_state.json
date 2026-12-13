@@ -1,5 +1,5 @@
 {
- "lastPosted": 197,
+ "lastPosted": 198,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -187,7 +187,8 @@
   "z11",
   "k11",
   "p11",
-  "f12"
+  "f12",
+  "m12"
  ],
  "history": [
   1794975660780,
@@ -380,7 +381,8 @@
   1797036980583,
   1797064872806,
   1797092753251,
-  1797120686883
+  1797120686883,
+  1797152091145
  ],
  "recentQuotes": [
   "every room feels a little too loud until you sit beside me and suddenly the only thing that matters is your shoulder against mine",
@@ -403,10 +405,11 @@
   "when you stare at your lock screen for ten full minutes after they text good morning because your day literally doesnt start until they reply",
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
- "lastSource": "gemini",
- "lastMediaId": "17987930603899067",
- "lastCaption": "always better when you are there #relationshipquotes #softlove #couplegoals #lovetok",
+ "lastSource": "pool",
+ "lastMediaId": "18183414109446766",
+ "lastCaption": "#couplegoals #relationshipgoals #lovehumor #relatable",
  "usedAudio": [
+  "1670535227978184",
   "901058052747240",
   "1115641284390454",
   "2171202703776443",
@@ -465,7 +468,6 @@
   "2111302112871955",
   "2070893203582508",
   "2150999229139277",
-  "1669192674919295",
-  "1050193027505224"
+  "1669192674919295"
  ]
 }
