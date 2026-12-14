@@ -1,5 +1,5 @@
 {
- "lastPosted": 199,
+ "lastPosted": 200,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -188,7 +188,8 @@
   "k11",
   "p11",
   "f12",
-  "m12"
+  "m12",
+  "r12"
  ],
  "history": [
   1794975660780,
@@ -383,7 +384,8 @@
   1797092753251,
   1797120686883,
   1797152091145,
-  1797180069610
+  1797180069610,
+  1797207930297
  ],
  "recentQuotes": [
   "i keep every little voice note you send me on your walk home just so i can hear your keys jingle and your breath catch in the cold",
@@ -407,10 +409,11 @@
   "when you stare at your lock screen for ten full minutes after they text good morning because your day literally doesnt start until they reply",
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
- "lastSource": "gemini",
- "lastMediaId": "18084321839403526",
- "lastCaption": "safest sound in the world #softlove #relationshipquotes #lovequotes #couplelove",
+ "lastSource": "pool",
+ "lastMediaId": "18175477126475277",
+ "lastCaption": "#couplegoals #lovequotes #relationshipgoals #flirty",
  "usedAudio": [
+  "1702109120425587",
   "1396638141245057",
   "1670535227978184",
   "901058052747240",
@@ -469,7 +472,6 @@
   "2070893203582508",
   "1174663491804134",
   "2111302112871955",
-  "2070893203582508",
-  "2150999229139277"
+  "2070893203582508"
  ]
 }
