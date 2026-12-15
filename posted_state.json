@@ -1,5 +1,5 @@
 {
- "lastPosted": 202,
+ "lastPosted": 203,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -191,7 +191,8 @@
   "m12",
   "r12",
   "z12",
-  "k12"
+  "k12",
+  "p12"
  ],
  "history": [
   1794975660780,
@@ -389,7 +390,8 @@
   1797180069610,
   1797207930297,
   1797235883184,
-  1797267276566
+  1797267276566,
+  1797295203710
  ],
  "recentQuotes": [
   "i keep every little voice note you send me on your walk home just so i can hear your keys jingle and your breath catch in the cold",
@@ -414,9 +416,10 @@
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
  "lastSource": "pool",
- "lastMediaId": "18118293722144487",
- "lastCaption": "#couplegoals #relatable #lovehumor #crushproblems",
+ "lastMediaId": "18220755832329606",
+ "lastCaption": "#lovequotes #relationshipgoals #couplegoals #lovelanguage",
  "usedAudio": [
+  "1084070506105276",
   "1633509313412278",
   "1081822761548007",
   "1702109120425587",
@@ -475,7 +478,6 @@
   "1174663491804134",
   "4592557824320671",
   "490961684891936",
-  "2070893203582508",
-  "1174663491804134"
+  "2070893203582508"
  ]
 }
