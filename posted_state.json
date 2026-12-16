@@ -1,5 +1,5 @@
 {
- "lastPosted": 207,
+ "lastPosted": 208,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -195,10 +195,10 @@
   "p12",
   "f13",
   "m13",
-  "r13"
+  "r13",
+  "y13"
  ],
  "history": [
-  1794975660780,
   1794978153444,
   1794981754175,
   1794985344547,
@@ -398,7 +398,8 @@
   1797323188210,
   1797351484765,
   1797379297617,
-  1797410729706
+  1797410729706,
+  1797438677792
  ],
  "recentQuotes": [
   "i never realize how tense my shoulders are until you lean your head against my arm and my whole world just goes quiet",
@@ -423,10 +424,11 @@
   "when you stare at your lock screen for ten full minutes after they text good morning because your day literally doesnt start until they reply",
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
- "lastSource": "gemini",
- "lastMediaId": "18086334038375230",
- "lastCaption": "always the safest place to land #lovequotes #relationshipgoals #softlove #romance",
+ "lastSource": "pool",
+ "lastMediaId": "17917183668589615",
+ "lastCaption": "#lovequotes #relationshipgoals #couplegoals #softlove",
  "usedAudio": [
+  "324847240310172",
   "334119042659371",
   "2519800484733231",
   "648752097461999",
@@ -485,7 +487,6 @@
   "4592557824320671",
   "791100175308965",
   "1619590552945205",
-  "426749629636626",
-  "1128577410094276"
+  "426749629636626"
  ]
 }
