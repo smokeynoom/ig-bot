@@ -1,5 +1,5 @@
 {
- "lastPosted": 213,
+ "lastPosted": 214,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -204,7 +204,6 @@
   "m14"
  ],
  "history": [
-  1794996142372,
   1794999743883,
   1795003348893,
   1795006972191,
@@ -404,9 +403,11 @@
   1797494645449,
   1797525949676,
   1797553927493,
-  1797581880192
+  1797581880192,
+  1797609906468
  ],
  "recentQuotes": [
+  "i bought your favorite tea yesterday just so you would have an excuse to walk barefoot across my kitchen again this weekend",
   "i never realize how tense my shoulders are until you lean your head against my arm and my whole world just goes quiet",
   "i keep every little voice note you send me on your walk home just so i can hear your keys jingle and your breath catch in the cold",
   "every room feels a little too loud until you sit beside me and suddenly the only thing that matters is your shoulder against mine",
@@ -429,10 +430,11 @@
   "when you stare at your lock screen for ten full minutes after they text good morning because your day literally doesnt start until they reply",
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
- "lastSource": "pool",
- "lastMediaId": "18226084900353642",
- "lastCaption": "#couplegoals #relationshipgoals #lovehumor #relatable",
+ "lastSource": "gemini",
+ "lastMediaId": "18511454731098811",
+ "lastCaption": "always have a warm cup waiting for you #softlove #lovetok #couplegoals #romance",
  "usedAudio": [
+  "3464360117083448",
   "1537621245053508",
   "1128366378536996",
   "1663147851956048",
@@ -491,7 +493,6 @@
   "1633219805224358",
   "1344799250995003",
   "183403658964987",
-  "2070893203582508",
-  "2150999229139277"
+  "2070893203582508"
  ]
 }
