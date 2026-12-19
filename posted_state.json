@@ -1,5 +1,5 @@
 {
- "lastPosted": 214,
+ "lastPosted": 215,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -201,10 +201,10 @@
   "k13",
   "p13",
   "f14",
-  "m14"
+  "m14",
+  "r14"
  ],
  "history": [
-  1794999743883,
   1795003348893,
   1795006972191,
   1795010535717,
@@ -404,7 +404,8 @@
   1797525949676,
   1797553927493,
   1797581880192,
-  1797609906468
+  1797609906468,
+  1797641446511
  ],
  "recentQuotes": [
   "i bought your favorite tea yesterday just so you would have an excuse to walk barefoot across my kitchen again this weekend",
@@ -430,10 +431,11 @@
   "when you stare at your lock screen for ten full minutes after they text good morning because your day literally doesnt start until they reply",
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
- "lastSource": "gemini",
- "lastMediaId": "18511454731098811",
- "lastCaption": "always have a warm cup waiting for you #softlove #lovetok #couplegoals #romance",
+ "lastSource": "pool",
+ "lastMediaId": "18136541521894404",
+ "lastCaption": "#couplegoals #lovequotes #relationshipgoals #flirty",
  "usedAudio": [
+  "629092835708696",
   "3464360117083448",
   "1537621245053508",
   "1128366378536996",
@@ -492,7 +494,6 @@
   "1619590552945205",
   "1633219805224358",
   "1344799250995003",
-  "183403658964987",
-  "2070893203582508"
+  "183403658964987"
  ]
 }
