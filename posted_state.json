@@ -1,5 +1,5 @@
 {
- "lastPosted": 217,
+ "lastPosted": 218,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -204,10 +204,10 @@
   "m14",
   "r14",
   "y14",
-  "z14"
+  "z14",
+  "k14"
  ],
  "history": [
-  1795010535717,
   1795014136713,
   1795017740544,
   1795021341167,
@@ -407,7 +407,8 @@
   1797609906468,
   1797641446511,
   1797669358181,
-  1797697362664
+  1797697362664,
+  1797725321822
  ],
  "recentQuotes": [
   "i bought your favorite tea yesterday just so you would have an excuse to walk barefoot across my kitchen again this weekend",
@@ -434,9 +435,10 @@
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
  "lastSource": "pool",
- "lastMediaId": "18007346402798340",
- "lastCaption": "#lovequotes #relationshipgoals #couplegoals #relatable",
+ "lastMediaId": "17890562256505477",
+ "lastCaption": "#couplegoals #relatable #lovehumor #crushproblems",
  "usedAudio": [
+  "3412919822214962",
   "1504185981592554",
   "3247808222077595",
   "629092835708696",
@@ -495,7 +497,6 @@
   "1980861185258012",
   "269555593582936",
   "2150999229139277",
-  "1619590552945205",
-  "1633219805224358"
+  "1619590552945205"
  ]
 }
