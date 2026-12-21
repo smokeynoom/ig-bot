@@ -1,5 +1,5 @@
 {
- "lastPosted": 222,
+ "lastPosted": 223,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -208,10 +208,10 @@
   "k14",
   "p14",
   "f15",
-  "m15"
+  "m15",
+  "r15"
  ],
  "history": [
-  1795028541127,
   1795032175175,
   1795060236724,
   1795070640937,
@@ -411,7 +411,8 @@
   1797756781160,
   1797784713452,
   1797812677019,
-  1797840651020
+  1797840651020,
+  1797872105569
  ],
  "recentQuotes": [
   "you leave your hair ties on my bedside table and suddenly my whole apartment feels like somewhere i actually want to stay",
@@ -438,10 +439,11 @@
   "when you stare at your lock screen for ten full minutes after they text good morning because your day literally doesnt start until they reply",
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
- "lastSource": "gemini",
- "lastMediaId": "18021915275990911",
- "lastCaption": "feels like home. #relationshipgoals #softlove #lovequotes #couples #romance",
+ "lastSource": "pool",
+ "lastMediaId": "17916364725570722",
+ "lastCaption": "#couplegoals #lovequotes #relationshipgoals #flirty",
  "usedAudio": [
+  "1583297841767233",
   "1705894321116364",
   "1058207179355751",
   "1724757909231222",
@@ -500,7 +502,6 @@
   "2241434826806507",
   "2101357253846242",
   "1105832515616055",
-  "1943952960312674",
-  "2049021335646556"
+  "1943952960312674"
  ]
 }
