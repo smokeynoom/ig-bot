@@ -1,5 +1,5 @@
 {
- "lastPosted": 221,
+ "lastPosted": 222,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -211,7 +211,6 @@
   "m15"
  ],
  "history": [
-  1795024940091,
   1795028541127,
   1795032175175,
   1795060236724,
@@ -411,9 +410,11 @@
   1797725321822,
   1797756781160,
   1797784713452,
-  1797812677019
+  1797812677019,
+  1797840651020
  ],
  "recentQuotes": [
+  "you leave your hair ties on my bedside table and suddenly my whole apartment feels like somewhere i actually want to stay",
   "i bought your favorite tea yesterday just so you would have an excuse to walk barefoot across my kitchen again this weekend",
   "i never realize how tense my shoulders are until you lean your head against my arm and my whole world just goes quiet",
   "i keep every little voice note you send me on your walk home just so i can hear your keys jingle and your breath catch in the cold",
@@ -437,10 +438,11 @@
   "when you stare at your lock screen for ten full minutes after they text good morning because your day literally doesnt start until they reply",
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
- "lastSource": "pool",
- "lastMediaId": "17915013441600186",
- "lastCaption": "#couplegoals #relationshipgoals #lovehumor #relatable",
+ "lastSource": "gemini",
+ "lastMediaId": "18021915275990911",
+ "lastCaption": "feels like home. #relationshipgoals #softlove #lovequotes #couples #romance",
  "usedAudio": [
+  "1705894321116364",
   "1058207179355751",
   "1724757909231222",
   "521711751036658",
@@ -499,7 +501,6 @@
   "2101357253846242",
   "1105832515616055",
   "1943952960312674",
-  "2049021335646556",
-  "1980861185258012"
+  "2049021335646556"
  ]
 }
