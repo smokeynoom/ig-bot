@@ -1,5 +1,5 @@
 {
- "lastPosted": 236,
+ "lastPosted": 237,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -222,10 +222,10 @@
   "k16",
   "p16",
   "f17",
-  "m17"
+  "m17",
+  "r17"
  ],
  "history": [
-  1795484654882,
   1795523811825,
   1795580911688,
   1795584578393,
@@ -425,7 +425,8 @@
   1798158911804,
   1798186860192,
   1798214839014,
-  1798246304356
+  1798246304356,
+  1798274425161
  ],
  "recentQuotes": [
   "you leave your hair ties on my bedside table and suddenly my whole apartment feels like somewhere i actually want to stay",
@@ -453,9 +454,10 @@
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
  "lastSource": "pool",
- "lastMediaId": "18615822361071423",
- "lastCaption": "#couplegoals #relationshipgoals #lovehumor #relatable",
+ "lastMediaId": "18132192506292381",
+ "lastCaption": "#couplegoals #lovequotes #relationshipgoals #flirty",
  "usedAudio": [
+  "2276077889353728",
   "4222440554715903",
   "489011486557781",
   "1594678569365029",
@@ -514,7 +516,6 @@
   "1619590552945205",
   "1619590552945205",
   "2150999229139277",
-  "2150999229139277",
-  "213441570410391"
+  "2150999229139277"
  ]
 }
