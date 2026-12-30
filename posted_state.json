@@ -1,5 +1,5 @@
 {
- "lastPosted": 248,
+ "lastPosted": 249,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -237,7 +237,6 @@
   "p18"
  ],
  "history": [
-  1795615995304,
   1795619479827,
   1795626732818,
   1795630228486,
@@ -437,9 +436,11 @@
   1798505128275,
   1798532994970,
   1798560948910,
-  1798589009797
+  1798589009797,
+  1798620498369
  ],
  "recentQuotes": [
+  "i caught myself smiling in the grocery store aisle just because they were playing that song you were humming in the kitchen",
   "you leave your hair ties on my bedside table and suddenly my whole apartment feels like somewhere i actually want to stay",
   "i bought your favorite tea yesterday just so you would have an excuse to walk barefoot across my kitchen again this weekend",
   "i never realize how tense my shoulders are until you lean your head against my arm and my whole world just goes quiet",
@@ -464,10 +465,11 @@
   "when you stare at your lock screen for ten full minutes after they text good morning because your day literally doesnt start until they reply",
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
- "lastSource": "pool",
- "lastMediaId": "18350155540262564",
- "lastCaption": "#lovequotes #relationshipgoals #couplegoals #lovelanguage",
+ "lastSource": "gemini",
+ "lastMediaId": "18139942750665697",
+ "lastCaption": "you make every ordinary place feel soft #romance #lovequotes #couplequotes #relationshipposts",
  "usedAudio": [
+  "1615864100014484",
   "1183886391162658",
   "213441570410391",
   "654235102189426",
@@ -526,7 +528,6 @@
   "2385329925545043",
   "974736085043189",
   "1766806537754686",
-  "1170222402169438",
-  "1509756471166241"
+  "1170222402169438"
  ]
 }
