@@ -1,5 +1,5 @@
 {
- "lastPosted": 249,
+ "lastPosted": 250,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -234,10 +234,10 @@
   "y18",
   "z18",
   "k18",
-  "p18"
+  "p18",
+  "f19"
  ],
  "history": [
-  1795619479827,
   1795626732818,
   1795630228486,
   1795633796469,
@@ -437,7 +437,8 @@
   1798532994970,
   1798560948910,
   1798589009797,
-  1798620498369
+  1798620498369,
+  1798648339805
  ],
  "recentQuotes": [
   "i caught myself smiling in the grocery store aisle just because they were playing that song you were humming in the kitchen",
@@ -465,10 +466,11 @@
   "when you stare at your lock screen for ten full minutes after they text good morning because your day literally doesnt start until they reply",
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
- "lastSource": "gemini",
- "lastMediaId": "18139942750665697",
- "lastCaption": "you make every ordinary place feel soft #romance #lovequotes #couplequotes #relationshipposts",
+ "lastSource": "pool",
+ "lastMediaId": "18062385014584969",
+ "lastCaption": "#flirty #relationshipgoals #lovequotes #couplegoals",
  "usedAudio": [
+  "1167487809330706",
   "1615864100014484",
   "1183886391162658",
   "213441570410391",
@@ -527,7 +529,6 @@
   "1488892126453832",
   "2385329925545043",
   "974736085043189",
-  "1766806537754686",
-  "1170222402169438"
+  "1766806537754686"
  ]
 }
