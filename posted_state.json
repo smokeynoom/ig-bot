@@ -1,5 +1,5 @@
 {
- "lastPosted": 251,
+ "lastPosted": 252,
  "poolIndex": 17,
  "postedItems": [
   "v001",
@@ -236,10 +236,10 @@
   "k18",
   "p18",
   "f19",
-  "m19"
+  "m19",
+  "r19"
  ],
  "history": [
-  1795630228486,
   1795633796469,
   1795637211870,
   1795640702937,
@@ -439,7 +439,8 @@
   1798589009797,
   1798620498369,
   1798648339805,
-  1798676345685
+  1798676345685,
+  1798704280097
  ],
  "recentQuotes": [
   "i caught myself smiling in the grocery store aisle just because they were playing that song you were humming in the kitchen",
@@ -468,9 +469,10 @@
   "when you stare at your screen waiting for five minutes to pass so it doesnt look like you were just hovering over the keyboard"
  ],
  "lastSource": "pool",
- "lastMediaId": "18136389154701158",
- "lastCaption": "#couplegoals #relationshipgoals #lovehumor #relatable",
+ "lastMediaId": "18143511256644577",
+ "lastCaption": "#couplegoals #lovequotes #relationshipgoals #flirty",
  "usedAudio": [
+  "980466651724974",
   "832229768738606",
   "1167487809330706",
   "1615864100014484",
@@ -529,7 +531,6 @@
   "1115641284390454",
   "2171202703776443",
   "1488892126453832",
-  "2385329925545043",
-  "974736085043189"
+  "2385329925545043"
  ]
 }
